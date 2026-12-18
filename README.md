@@ -35,6 +35,15 @@ The system connects two workflows via a shared `row_id` and `name_th` keys acros
 - **Combined Pipeline:** Achieved **100%** pass rate on combined RAG + phonetic verification tests (including orthographic variants such as *"เฌอณิษฐา"* vs. *"เฌอนิษฐา"*).
 
 ---
+## Pipeline & Evaluation
+
+![Data_Pipeline_Name](images/Data_Pipeline_Name.jpg)
+
+![Data_Pipeline_Phonetic_Detection](images/Data_Pipeline_Phonetic_Detection.jpg)
+
+![Detect_bully](images/Detect_bully.jpg)
+
+![Gold_Test_Set](images/Gold_Test_Set.jpg)
 
 ## 📂 Repository Structure
 

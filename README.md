@@ -10,7 +10,7 @@ A **mini-RAG** Thai given-name recommendation system paired with a **non-judgmen
 ## 👤 My Role & Contributions
 
 This was a 2-person team project. I led the **Data Engineering, Phonetic Bullying-Detection Pipeline, Prompt Engineering & Evaluation**, focusing on:
-- **Data Cleaning & Structuring:** Cleaned and structured 300 Thai name entries into `names_final.csv` (with `row_id` primary keys) and prepared chunked datasets for retrieval (`names_chunks.csv` / `.json`).
+- **Data Cleaning & Structuring:** Cleaned and structured 300 Thai name entries into `names_final.csv` (with `row_id` primary keys) and prepared chunked datasets for retrieval (used in the RAG workflow; not included in this repo).
 - **Phonetic & Syllabification Pipeline:** Built rule-based Thai syllabification, reading, and romanization workflows using `PyThaiNLP` and regular expressions (`build_phonetics.py` → `phonetic_with_ipa.csv`).
 - **Linguistic Rule Tuning:** Designed the `KEEP_AS_IS_SYLLABLES` lock list to prevent erroneous syllable splitting (e.g., preventing *"มน"* from splitting into *"มะ-นะ"*, and handling compounds like *"ศิริกมลธิดา"*).
 - **Bullying-Risk Detection Model:** Developed the homophone and phonetic similarity screening logic (`detect_bully_phonetics.py` → `phonetic_bully_checked.csv`, 11 columns) with **Safe / Caution / High-Risk** tags.

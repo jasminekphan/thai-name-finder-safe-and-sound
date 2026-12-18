@@ -1,0 +1,4 @@
+row_id,name_th,syllables_th,syllable_count,romanized,gender_clean,pron_th,phonetic_key,bully_risk_level,bully_risk_label,bully_reason
+1,อารียา,อา-รี-ยา,3,a ri ya,หญิง,อา-รี-ยา,อารียา|ariya,safe,🟢 ปลอดภัย,ไม่พบพยางค์หรือคำอ่านที่เข้าข่ายคำเสี่ยงในลิสต์เบื้องต้น
+2,กานต์ธีร์,กาน-ที,2,kan thi,ชาย,กาน-ที,กานต์ธีร์|kanthi,safe,🟢 ปลอดภัย,ไม่พบพยางค์หรือคำอ่านที่เข้าข่ายคำเสี่ยงในลิสต์เบื้องต้น
+3,อาภาพร,อา-ภา-พร,3,a pa phon,หญิง,อา-ภา-พร,อาภาพร|apaphon,caution,🟡 ควรระวัง,"พบเสียง/พยางค์ที่อาจถูกนำไปล้อเลียนได้: SOUND~porn(พอน), SOUND~porn(phon)"

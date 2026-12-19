@@ -62,4 +62,4 @@ thai-name-finder-safe-and-sound/
 
 ## 🛠️ Tech Stack
 - **Language & Libraries:** Python, `pandas`, `PyThaiNLP`, Regular Expressions (`re`)
-- **Domain Focus:** Thai Phonology & Syllabification, Data Cleaning & Schema Design, False-Positive / Error Analysis, Rubric-driven Evaluation
+- **Domain Focus:** Thai Syllabification, Thai and English Phonology, Data Cleaning & Schema Design, False-Positive / Error Analysis, Rubric-driven Evaluation

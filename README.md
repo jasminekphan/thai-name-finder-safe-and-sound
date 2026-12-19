@@ -41,7 +41,7 @@ The system connects two workflows via a shared `row_id` and `name_th` keys acros
 
 ![Data_Pipeline_Phonetic_Detection](images/Data_Pipeline_Phonetic_Detection.jpg)
 
-![Detect_bully](images/Detect_bully.jpg)
+![mini-RAG_Evalution](images/mini-RAG_Evalution.jpg)
 
 ![Gold_Test_Set](images/Gold_Test_Set.jpg)
 

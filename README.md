@@ -1,6 +1,6 @@
 # Thai Name Finder, Safe & Sound 🇹🇭
 
-> *Coursework Capstone Project — Thai Natural Language Processing (NLP)*  
+> *Coursework Capstone Project — Natural Language Processing (NLP)*  
 > *Team Project (2 members)*
 
 A **mini-RAG** Thai given-name recommendation system paired with a **non-judgmental phonetic bullying-detection filter**. Designed to move beyond traditional letter/numerology tools and ungrounded LLM outputs by combining semantic search, deterministic linguistic rules, and Thai/English homophone risk screening.
